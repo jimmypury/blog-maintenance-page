@@ -1,10 +1,5 @@
 {
   "name": "blog-maintenance-page",
   "compatibility_date": "2025-01-01",
-  "pages_build_output_dir": ".",
-  "build": {
-    "command": "",
-    "cwd": ".",
-    "watch_dir": "."
-  }
+  "pages_build_output_dir": "."
 }
