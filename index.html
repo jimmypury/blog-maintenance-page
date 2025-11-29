@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jimmy's Blog · 维护中</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="badge">blog.jimmyho.net</div>
+  <h1>Jimmy's Blog · 维护中</h1>
+        <p>
+          我正在为服务器升级全新的系统与部署流程，博客内容会在完成验证后第一时间恢复上线。
+        </p>
+        <div class="status-pill">
+          <span class="dot"></span>
+          预计维护完成时间：<strong>2025 年 12 月底</strong>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="panel info">
+          <h2>关于 Jimmy Ho 的技术博客</h2>
+          <p>
+            这里记录我的实战经验、踩坑总结与技术洞察，以及生活碎碎念。
+          </p>
+          <dl>
+            <div>
+              <dt>作者</dt>
+              <dd>Jimmy Ho · 996牛马</dd>
+            </div>
+            <div>
+              <dt>上线时间</dt>
+              <dd>2014 年起持续更新</dd>
+            </div>
+            <div>
+              <dt>兴趣领域</dt>
+              <dd>存储系统、端侧性能优化、LLM 工程化、云架构、网络工程</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="panel contact">
+          <h2>保持同步</h2>
+          <p>如果你想第一时间获知恢复进度，欢迎通过以下方式联系我：</p>
+          <div class="links">
+            <a href="mailto:jimmyhochina@outlook.com" target="_blank" rel="noopener">
+              jimmyhochina(#at)outlook.com
+            </a>
+            <a href="mailto:me@jimmyho.net" target="_blank" rel="noopener">
+              me(#at)jimmyho.net
+            </a>
+            <a href="https://github.com/jimmypury" target="_blank" rel="noopener">
+              GitHub (#at)jimmypury
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <p>© <span id="year"></span> Jimmy Ho</p>
+      </footer>
+    </div>
+
+    <script>
+      const yearEl = document.getElementById("year");
+      const now = new Date();
+      yearEl.textContent = now.getFullYear();
+    </script>
+  </body>
+</html>
